@@ -1,0 +1,59 @@
+/* Hide radio buttons */
+.starability-growRotate input {
+  position: absolute;
+  opacity: 0;
+}
+
+/* Container */
+.starability-growRotate {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+}
+
+/* Star style */
+.starability-growRotate label {
+  font-size: 2rem;
+  color: #ccc;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect */
+.starability-growRotate label:hover,
+.starability-growRotate label:hover ~ label {
+  color: gold;
+  transform: scale(1.2);
+}
+
+/* Checked stars */
+.starability-growRotate input:checked ~ label {
+  color: gold;
+}
+
+/* Animation */
+@keyframes grow-rotate {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  100% {
+    transform: scale(1.3) rotate(360deg);
+  }
+}
+
+.starability-growRotate input:checked + label {
+  animation: grow-rotate 0.5s ease;
+}
+
+.rating {
+  display: block;
+}
+
+.rating label[for] {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.starability-growRotate {
+  display: block;
+}

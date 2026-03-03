@@ -5,19 +5,20 @@
 
     <h3 class="mb-3"><%= listing.title %></h3>
 
-    <div class="card mb-3">
-      <% if(listing.image && listing.image.url){ %>
-  <img src="<%= listing.image.url %>"
-       class="card-img-top show-img"
-       alt="listing_image"/>
-<% } else { %>
-  <img src="https://via.placeholder.com/600x400?text=No+Image"
-       class="card-img-top show-img"
-       alt="no_image"/>
-<% } %>
-        class="card-img-top show-img"
-        alt="listing_image"
-      />
+  <div class="card mb-3">
+  <% if(listing.image && listing.image.url){ %>
+    <img 
+      src="<%= listing.image.url %>"
+      class="card-img-top show-img"
+      alt="listing_image"
+    />
+  <% } else { %>
+    <img 
+      src="https://via.placeholder.com/600x400?text=No+Image"
+      class="card-img-top show-img"
+      alt="no_image"
+    />
+  <% } %>
 
       <div class="card-body">
         <p class="text-muted mb-1">
